@@ -1,0 +1,22 @@
+{
+    "name": "rojson/rojson",
+    "description": "Stores and transports data in .rojson files. Each field name is written once, and you can open only the fields you need",
+    "type": "library",
+    "license": "MIT",
+    "homepage": "https://rojson.org",
+    "keywords": ["json", "serialization", "columnar", "binary"],
+    "authors": [{ "name": "Renato Oliva" }],
+    "support": {
+        "docs": "https://rojson.org/php",
+        "issues": "https://github.com/rojson-org/rojson/issues",
+        "source": "https://github.com/rojson-org/rojson"
+    },
+    "require": {
+        "php": ">=8.1",
+        "ext-zlib": "*"
+    },
+    "autoload": {
+        "psr-4": { "Rojson\\": "src/" },
+        "files": ["src/functions.php"]
+    }
+}
